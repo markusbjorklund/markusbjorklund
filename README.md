@@ -6,10 +6,11 @@ Bachelor of Engineering (Information Technology) graduate with 15+ years in layo
  
 * [Linkedin](https://www.linkedin.com/in/markus-bjorklund)
 * [Personal website](https://markusbjorklund.com)
+* [Instagram](https://www.instagram.com/markus__bjorklund)
+
 <!--
 * [CV](https://markusbjorklund.com/cv)
 -->
-* [Instagram](https://www.instagram.com/markus__bjorklund)
 
 <!--
 **markusbjorklund/markusbjorklund** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

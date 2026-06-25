@@ -1,10 +1,14 @@
 ## Hi. I am Markus.
 
+<!-- 
 Bachelor of Engineering (Information Technology) graduate with 15+ years in layout and editorial design across print and digital media. Experienced in workflow optimization and automation through software development. Focused on using technology to enhance media production and operational efficiency.
+-->
  
 * [Linkedin](https://www.linkedin.com/in/markus-bjorklund)
 * [Personal website](https://markusbjorklund.com)
+<!--
 * [CV](https://markusbjorklund.com/cv)
+-->
 * [Instagram](https://www.instagram.com/markus__bjorklund)
 
 <!--

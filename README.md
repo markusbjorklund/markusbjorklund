@@ -5,6 +5,7 @@ Bachelor of Engineering (Information Technology) graduate with 15+ years in layo
 -->
  
 * [Linkedin](https://www.linkedin.com/in/markus-bjorklund)
+* [CV](https://markusbjorklund.com/cv)
 * [Personal website](https://markusbjorklund.com)
 * [Instagram](https://www.instagram.com/markus__bjorklund)
 
